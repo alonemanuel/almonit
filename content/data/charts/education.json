@@ -1,0 +1,33 @@
+{
+  "schoolEnrollment": {
+    "title": "תלמידים לפי מערכת חינוך (2023)",
+    "source": "משרד החינוך, 2023",
+    "data": [
+      { "system": "חינוך ממלכתי", "students": 820000 },
+      { "system": "חינוך ממלכתי-דתי", "students": 290000 },
+      { "system": "חינוך חרדי מוכר", "students": 180000 },
+      { "system": "חינוך חרדי עצמאי", "students": 220000 },
+      { "system": "חינוך ערבי", "students": 470000 }
+    ]
+  },
+  "coreSubjects": {
+    "title": "שיעורי לימוד מקצועות ליבה (% מהתלמידים)",
+    "source": "משרד החינוך, 2023",
+    "data": [
+      { "subject": "מתמטיקה", "haredim": 35, "state": 100 },
+      { "subject": "אנגלית", "haredim": 30, "state": 100 },
+      { "subject": "מדעים", "haredim": 25, "state": 98 },
+      { "subject": "מחשבים", "haredim": 20, "state": 85 }
+    ]
+  },
+  "bagrut": {
+    "title": "שיעורי זכאות לבגרות לפי מגזר (%)",
+    "source": "משרד החינוך, 2023",
+    "data": [
+      { "group": "חילונים", "rate": 72 },
+      { "group": "דתיים-לאומיים", "rate": 68 },
+      { "group": "ערבים", "rate": 57 },
+      { "group": "חרדים", "rate": 12 }
+    ]
+  }
+}

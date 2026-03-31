@@ -1,0 +1,45 @@
+{
+  "populationGrowth": {
+    "title": "גידול אוכלוסיית החרדים בישראל",
+    "source": "הלשכה המרכזית לסטטיסטיקה, 2024",
+    "unit": "אחוז מהאוכלוסייה",
+    "data": [
+      { "year": 1990, "percent": 4.5 },
+      { "year": 1995, "percent": 6.0 },
+      { "year": 2000, "percent": 7.5 },
+      { "year": 2005, "percent": 9.0 },
+      { "year": 2010, "percent": 10.5 },
+      { "year": 2015, "percent": 12.0 },
+      { "year": 2020, "percent": 13.5 },
+      { "year": 2024, "percent": 14.8 }
+    ],
+    "projections": [
+      { "year": 2030, "percent": 17.0, "projected": true },
+      { "year": 2040, "percent": 21.0, "projected": true },
+      { "year": 2050, "percent": 26.0, "projected": true }
+    ]
+  },
+  "fertilityRate": {
+    "title": "שיעור ילודה — חרדים לעומת כלל האוכלוסייה",
+    "source": "הלמ\"ס, 2023",
+    "data": [
+      { "group": "חרדים", "rate": 6.6 },
+      { "group": "דתיים-לאומיים", "rate": 4.2 },
+      { "group": "מסורתיים", "rate": 2.8 },
+      { "group": "חילונים", "rate": 2.1 },
+      { "group": "ערבים", "rate": 2.9 }
+    ]
+  },
+  "populationAbsolute": {
+    "title": "גודל הקהילה החרדית (אלפי נפשות)",
+    "source": "הלמ\"ס, 2024",
+    "data": [
+      { "year": 2000, "count": 550 },
+      { "year": 2005, "count": 700 },
+      { "year": 2010, "count": 850 },
+      { "year": 2015, "count": 1050 },
+      { "year": 2020, "count": 1200 },
+      { "year": 2024, "count": 1350 }
+    ]
+  }
+}

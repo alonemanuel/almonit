@@ -1,0 +1,40 @@
+{
+  "conscriptionRates": {
+    "title": "שיעורי גיוס לצה\"ל לפי מגזר (%)",
+    "source": "צה\"ל, 2024",
+    "data": [
+      { "year": 2015, "haredim": 3.5, "jewish": 72.0, "arab": 18.0 },
+      { "year": 2016, "haredim": 4.0, "jewish": 72.5, "arab": 19.0 },
+      { "year": 2017, "haredim": 4.2, "jewish": 73.0, "arab": 19.5 },
+      { "year": 2018, "haredim": 5.0, "jewish": 73.5, "arab": 20.0 },
+      { "year": 2019, "haredim": 5.2, "jewish": 73.0, "arab": 20.5 },
+      { "year": 2020, "haredim": 4.8, "jewish": 72.0, "arab": 19.0 },
+      { "year": 2021, "haredim": 5.5, "jewish": 73.0, "arab": 20.0 },
+      { "year": 2022, "haredim": 5.8, "jewish": 73.5, "arab": 20.5 },
+      { "year": 2023, "haredim": 6.0, "jewish": 74.0, "arab": 21.0 }
+    ]
+  },
+  "draftExemptions": {
+    "title": "בקשות דחיית גיוס שאושרו (2023)",
+    "source": "צה\"ל ומבקר המדינה, 2023",
+    "data": [
+      { "category": "לימודי תורה (ישיבות)", "count": 66000 },
+      { "category": "פטור רפואי", "count": 28000 },
+      { "category": "אי כשירות אחרת", "count": 15000 },
+      { "category": "שירות לאומי נשים", "count": 12000 }
+    ]
+  },
+  "yeshivaStudents": {
+    "title": "מספר פטורי גיוס לבני ישיבות לאורך השנים",
+    "source": "דוחות מבקר המדינה",
+    "data": [
+      { "year": 1948, "count": 400 },
+      { "year": 1960, "count": 5000 },
+      { "year": 1980, "count": 17000 },
+      { "year": 2000, "count": 30000 },
+      { "year": 2010, "count": 55000 },
+      { "year": 2020, "count": 63000 },
+      { "year": 2024, "count": 66000 }
+    ]
+  }
+}
